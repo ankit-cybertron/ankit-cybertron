@@ -8,4 +8,4 @@ Working on: quantization, model cost evaluation, safety evaluations and data pip
 
 Currently learning: CUDA for GPU programming, distillation, quantization and cost evaluation.
 
-[Portfolio](https://portfolio.ankit-cybertron.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/ankitcybertron/)
+[SafeCompress Paper](https://safecompress-paper.pages.dev/) · [Portfolio](https://portfolio.ankit-cybertron.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/ankitcybertron/)
